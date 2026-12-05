@@ -1,6 +1,6 @@
 package io.javafx.whitewoodcity;
 
-public abstract class JsonFileImpl implements JsonFile{
+public class JsonFileImpl implements JsonFile{
   private final String filename;
 
   public JsonFileImpl(String filename) {
