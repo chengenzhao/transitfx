@@ -3,6 +3,11 @@ package io.javafx.whitewoodcity.jvg;
 import static io.javafx.whitewoodcity.jvg.JVGLayer.*;
 
 public enum JsonKeys {
+  JVG("jvg"),
+  ORDER("order"),
+  ROTATE_COUNT("rotateCount"),
+  ACTIONS("actions"),
+
   STROKE_WIDTH("strokeWidth"),
   FILL("fill"),
   STROKE("stroke"),
