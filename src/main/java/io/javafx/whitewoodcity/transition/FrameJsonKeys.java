@@ -4,7 +4,8 @@ public enum FrameJsonKeys {
   DURATION("duration"),
   START_FRAME("startFrame"),
   END_FRAME("endFrame"),
-  AUTO_REVERSE("autoReverse")
+  AUTO_REVERSE("autoReverse"),
+  DEFAULT_TRANSITION_NAME("_")
   ;
 
   private final String key;

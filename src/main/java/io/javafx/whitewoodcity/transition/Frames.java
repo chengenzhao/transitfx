@@ -13,7 +13,7 @@ import javafx.util.Duration;
 import java.util.List;
 
 public class Frames extends AbstractTransitions{
-  private final String defaultTransitionName = "_";
+//  private final String defaultTransitionName = "_";
   private int currentFrame = 0;
   private final Image[] images;
   private final ImageView imageView;
@@ -52,7 +52,7 @@ public class Frames extends AbstractTransitions{
     this.images = images;
 
     currentTransition = buildTransition(duration, start, end);
-    record(defaultTransitionName, currentTransition);
+    record(FrameJsonKeys.DEFAULT_TRANSITION_NAME.key(), currentTransition);
   }
 
   public Transition buildTransition(Duration duration, int startFrame, int endFrame){
