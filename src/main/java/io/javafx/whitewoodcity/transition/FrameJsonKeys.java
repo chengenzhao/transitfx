@@ -1,11 +1,13 @@
 package io.javafx.whitewoodcity.transition;
 
+import static io.javafx.whitewoodcity.jvg.JsonKeys.DEFAULT_ACTION_NAME;
+
 public enum FrameJsonKeys {
   DURATION("duration"),
   START_FRAME("startFrame"),
   END_FRAME("endFrame"),
   AUTO_REVERSE("autoReverse"),
-  DEFAULT_TRANSITION_NAME("_")
+  DEFAULT_TRANSITION_NAME(DEFAULT_ACTION_NAME.key())
   ;
 
   private final String key;

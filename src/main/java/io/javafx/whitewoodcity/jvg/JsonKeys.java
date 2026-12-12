@@ -7,6 +7,7 @@ public enum JsonKeys {
   ORDER("order"),
   ROTATE_COUNT("rotateCount"),
   ACTIONS("actions"),
+  DEFAULT_ACTION_NAME("_"),
 
   STROKE_WIDTH("strokeWidth"),
   FILL("fill"),
